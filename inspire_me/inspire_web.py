@@ -67,7 +67,7 @@ async def main():
     topic = "engineering focus" if len(sys.argv) < 2 else " ".join(sys.argv[1:])
 
     options = ClaudeAgentOptions(
-        model="sonnet",  # or use "claude-sonnet-4-20250514" for specific version
+        model="claude-3-5-sonnet-20241022",  # Latest Sonnet 3.5
         system_prompt=(
             "You are InspireBot.\n"
             "- First, try WebSearch to find a short, uplifting quote relevant to the user's topic.\n"
